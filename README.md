@@ -146,3 +146,5 @@ uv run pytest
 uv run jira-link --help
 uv add some-package   # add a dependency
 ```
+
+CI runs `uv sync --group dev --locked && uv run pytest` on push/PR to `main`.
