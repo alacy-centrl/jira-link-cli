@@ -141,6 +141,8 @@ jira-link status
 
 ```bash
 uv sync
+uv sync --group dev
+uv run pytest
 uv run jira-link --help
 uv add some-package   # add a dependency
 ```
